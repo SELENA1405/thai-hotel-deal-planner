@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit secrets (never commit)
+.streamlit/secrets.toml
+
+# Planning documents stay local
+*.pdf
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
